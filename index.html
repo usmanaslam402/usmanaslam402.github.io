@@ -4,195 +4,224 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Usman Aslam | Data Engineer and Analytics Developer</title>
-<meta name="description" content="Usman Aslam is a data engineer and analyst in Philadelphia with an M.S. in Data Science. Data pipelines, analytics, and a set of open-source engineering projects.">
-<meta name="theme-color" content="#0d1117">
+<meta name="description" content="Usman Aslam is a data engineer and analyst in Philadelphia with an M.S. in Data Science. Data pipelines, analytics, and eleven open-source engineering projects.">
+<meta name="theme-color" content="#131723">
 <meta property="og:title" content="Usman Aslam | Data Engineer and Analytics Developer">
 <meta property="og:description" content="Data pipelines, analytics, and open-source engineering projects.">
+<meta property="og:image" content="https://usmanaslam402.github.io/images/hero1.jpg">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://usmanaslam402.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Poppins:wght@400;500;600&family=Raleway:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="progress" id="progress"></div>
 
-<header class="nav">
-  <a class="brand" href="#top">Usman Aslam</a>
-  <button class="menu" aria-label="Menu" aria-expanded="false">Menu</button>
+<header class="nav" id="nav">
+  <a class="brand" href="#top"><span class="logo">UA</span><span>USMAN</span></a>
   <nav id="links">
     <a href="#about">About</a>
     <a href="#projects">Projects</a>
     <a href="#skills">Skills</a>
     <a href="#experience">Experience</a>
     <a href="#contact">Contact</a>
+    <button class="theme" id="theme" aria-label="Toggle light and dark theme">&#9788;</button>
   </nav>
+  <button class="menu" id="menu" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </header>
 
 <main id="top">
 
-<section class="hero">
-  <p class="hello">Hi, I'm</p>
-  <h1>Usman Aslam</h1>
-  <p class="role"><span id="typed">Data Engineer</span><span class="caret" aria-hidden="true">|</span></p>
-  <p class="lead">I build data pipelines and analytics that people can trust, and I write software around them.</p>
-  <p class="cta">
-    <a class="btn primary" href="#projects">See projects</a>
-    <a class="btn" href="#contact">Get in touch</a>
-  </p>
+<section class="hero" id="hero">
+  <div class="bgs">
+    <div class="bg on" style="background-image:url(images/hero1.jpg)"></div>
+    <div class="bg" style="background-image:url(images/hero2.jpg)"></div>
+    <div class="bg" style="background-image:url(images/hero3.jpg)"></div>
+  </div>
+  <div class="veil"></div>
+  <div class="hero-text">
+    <h1 class="pop">Usman Aslam</h1>
+    <p class="role pop d1"><span id="typed"></span><span class="caret" aria-hidden="true">|</span></p>
+    <p class="lead pop d2">I build data pipelines and analytics that people can trust, and I write software around them.</p>
+    <p class="cta pop d3">
+      <a class="btn primary" href="#projects">See projects</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </p>
+  </div>
+  <a class="scroll" href="#about" aria-label="Scroll down"><span></span></a>
 </section>
 
-<section id="about">
-  <h2>About</h2>
-  <div class="prose">
-    <p>I'm a data engineer and business data analyst based in Philadelphia. I hold an M.S. in Data Science from the University of West Florida and a B.S. in Computer Software Engineering from National Textile University.</p>
-    <p>My day-to-day work is cloud data pipelines, data-quality rules and the reporting that sits on top of them. Outside of work I do research in applied statistics and machine learning, and I write small, tested software projects to keep my engineering skills sharp.</p>
-    <p>The projects below are eleven of those. Each is its own repository with a README, source code and a test suite.</p>
+<section id="about" class="wrap">
+  <h2 class="reveal">About</h2>
+  <div class="about">
+    <div class="reveal">
+      <h3>Data engineer and analytics developer</h3>
+      <p>I'm a data engineer and business data analyst based in Philadelphia. I hold an M.S. in Data Science from the University of West Florida and a B.S. in Computer Software Engineering from National Textile University.</p>
+      <p>My day-to-day work is cloud data pipelines, data-quality rules and the reporting that sits on top of them. Outside of work I do research in applied statistics and machine learning, and I write small, tested software projects to keep my engineering skills sharp.</p>
+      <p>The eleven projects below each live in their own repository with a README, source code and a test suite.</p>
+    </div>
+    <div class="stats reveal">
+      <div><b data-count="3">0</b><span>Roles since 2019</span></div>
+      <div><b data-count="11">0</b><span>Projects shipped</span></div>
+      <div><b data-count="2">0</b><span>Degrees</span></div>
+      <div><b data-count="100" data-suffix="%">0</b><span>Tests passing</span></div>
+    </div>
   </div>
 </section>
 
-<section id="projects">
-  <h2>Projects</h2>
-  <p class="note">Each project is a self-contained demo built for learning and portfolio use. None is a production system.</p>
+<section id="projects" class="wrap">
+  <h2 class="reveal">Projects</h2>
+  <p class="note reveal">Each project is a self-contained demo built for learning and portfolio use. None is a production system.</p>
   <div class="grid">
-
-    <article class="card">
-      <h3>lendpool</h3>
-      <p>Single-asset lending pool where suppliers earn interest and borrowers post collateral. Includes a Solidity contract and a tested JavaScript reference model with liquidations.</p>
+    <article class="card reveal">
+      <a class="shot" href="https://github.com/usmanaslam402/lendpool" target="_blank" rel="noopener" aria-label="LendPool: Lending Protocol on GitHub">
+        <div class="slides"><img src="images/lendpool-1.jpg" alt="LendPool: Lending Protocol preview 1" loading="lazy" class=on><img src="images/lendpool-2.jpg" alt="LendPool: Lending Protocol preview 2" loading="lazy"></div><div class="dots"><i class=on></i><i></i></div>
+      </a>
+      <h3>LendPool: Lending Protocol</h3>
+      <p>Single-asset lending pool where suppliers earn interest and borrowers post collateral. A Solidity contract plus a tested JavaScript reference model with interest indexes and liquidations.</p>
       <ul class="tags"><li>Solidity</li><li>JavaScript</li></ul>
-      <a href="https://github.com/usmanaslam402/lendpool">Source on GitHub</a>
+      <a class="link" href="https://github.com/usmanaslam402/lendpool" target="_blank" rel="noopener">View on GitHub <span>&rarr;</span></a>
     </article>
-
-    <article class="card">
-      <h3>alphatest-backtester</h3>
-      <p>Backtesting library for rule-based trading ideas. Applies signals with a one-bar delay, charges costs, and reports Sharpe ratio and drawdown against buy-and-hold.</p>
+    <article class="card reveal">
+      <a class="shot" href="https://github.com/usmanaslam402/alphatest-backtester" target="_blank" rel="noopener" aria-label="AlphaTest: Strategy Backtester on GitHub">
+        <div class="slides"><img src="images/alphatest-backtester-1.jpg" alt="AlphaTest: Strategy Backtester preview 1" loading="lazy" class=on><img src="images/alphatest-backtester-2.jpg" alt="AlphaTest: Strategy Backtester preview 2" loading="lazy"></div><div class="dots"><i class=on></i><i></i></div>
+      </a>
+      <h3>AlphaTest: Strategy Backtester</h3>
+      <p>Backtest rule-based trading ideas in Python. Signals apply with a one-bar delay, costs are charged, and results report Sharpe ratio and drawdown against buy-and-hold.</p>
       <ul class="tags"><li>Python</li><li>NumPy</li></ul>
-      <a href="https://github.com/usmanaslam402/alphatest-backtester">Source on GitHub</a>
+      <a class="link" href="https://github.com/usmanaslam402/alphatest-backtester" target="_blank" rel="noopener">View on GitHub <span>&rarr;</span></a>
     </article>
-
-    <article class="card">
-      <h3>swapkit-amm</h3>
-      <p>Constant-product market maker with LP shares, slippage limits and multi-hop routing, plus a small browser demo.</p>
+    <article class="card reveal">
+      <a class="shot" href="https://github.com/usmanaslam402/swapkit-amm" target="_blank" rel="noopener" aria-label="SwapKit: Constant-Product AMM on GitHub">
+        <div class="slides"><img src="images/swapkit-amm-1.jpg" alt="SwapKit: Constant-Product AMM preview 1" loading="lazy" class=on><img src="images/swapkit-amm-2.jpg" alt="SwapKit: Constant-Product AMM preview 2" loading="lazy"><img src="images/swapkit-amm-3.jpg" alt="SwapKit: Constant-Product AMM preview 3" loading="lazy"></div><div class="dots"><i class=on></i><i></i><i></i></div>
+      </a>
+      <h3>SwapKit: Constant-Product AMM</h3>
+      <p>Automated market maker with LP shares, slippage limits and multi-hop routing, with a small browser demo you can open and trade in.</p>
       <ul class="tags"><li>JavaScript</li><li>HTML</li></ul>
-      <a href="https://github.com/usmanaslam402/swapkit-amm">Source on GitHub</a>
+      <a class="link" href="https://github.com/usmanaslam402/swapkit-amm" target="_blank" rel="noopener">View on GitHub <span>&rarr;</span></a>
     </article>
-
-    <article class="card">
-      <h3>orderbook-otc</h3>
+    <article class="card reveal">
+      <a class="shot" href="https://github.com/usmanaslam402/orderbook-otc" target="_blank" rel="noopener" aria-label="OrderBook: Matching Engine on GitHub">
+        <div class="slides"><img src="images/orderbook-otc-1.jpg" alt="OrderBook: Matching Engine preview 1" loading="lazy" class=on><img src="images/orderbook-otc-2.jpg" alt="OrderBook: Matching Engine preview 2" loading="lazy"></div><div class="dots"><i class=on></i><i></i></div>
+      </a>
+      <h3>OrderBook: Matching Engine</h3>
       <p>Limit order matching engine with price-time priority, partial fills, self-trade prevention and an HTTP API.</p>
       <ul class="tags"><li>Node.js</li><li>REST</li></ul>
-      <a href="https://github.com/usmanaslam402/orderbook-otc">Source on GitHub</a>
+      <a class="link" href="https://github.com/usmanaslam402/orderbook-otc" target="_blank" rel="noopener">View on GitHub <span>&rarr;</span></a>
     </article>
-
-    <article class="card">
-      <h3>escrow-otc</h3>
-      <p>Peer-to-peer token swap escrow. The maker locks tokens, the taker fills in one transaction, and expired deals can be cancelled.</p>
+    <article class="card reveal">
+      <a class="shot" href="https://github.com/usmanaslam402/escrow-otc" target="_blank" rel="noopener" aria-label="Escrow: P2P Token Swaps on GitHub">
+        <div class="slides"><img src="images/escrow-otc-1.jpg" alt="Escrow: P2P Token Swaps preview 1" loading="lazy" class=on><img src="images/escrow-otc-2.jpg" alt="Escrow: P2P Token Swaps preview 2" loading="lazy"></div><div class="dots"><i class=on></i><i></i></div>
+      </a>
+      <h3>Escrow: P2P Token Swaps</h3>
+      <p>Peer-to-peer swap escrow. The maker locks tokens, the taker fills the deal in one transaction, and expired deals can be cancelled.</p>
       <ul class="tags"><li>Solidity</li><li>JavaScript</li></ul>
-      <a href="https://github.com/usmanaslam402/escrow-otc">Source on GitHub</a>
+      <a class="link" href="https://github.com/usmanaslam402/escrow-otc" target="_blank" rel="noopener">View on GitHub <span>&rarr;</span></a>
     </article>
-
-    <article class="card">
-      <h3>zk-bridge-sim</h3>
-      <p>Simulation of a two-chain bridge: Merkle inclusion proofs, a validator signing quorum and replay protection. Uses signature stand-ins, not zero-knowledge proofs.</p>
+    <article class="card reveal">
+      <a class="shot" href="https://github.com/usmanaslam402/zk-bridge-sim" target="_blank" rel="noopener" aria-label="Bridge Simulator: Two Chains on GitHub">
+        <div class="slides"><img src="images/zk-bridge-sim-1.jpg" alt="Bridge Simulator: Two Chains preview 1" loading="lazy" class=on><img src="images/zk-bridge-sim-2.jpg" alt="Bridge Simulator: Two Chains preview 2" loading="lazy"></div><div class="dots"><i class=on></i><i></i></div>
+      </a>
+      <h3>Bridge Simulator: Two Chains</h3>
+      <p>Simulation of a two-chain bridge with Merkle inclusion proofs, a validator signing quorum and replay protection. Signature stand-ins, not real zero-knowledge proofs.</p>
       <ul class="tags"><li>Python</li><li>pytest</li></ul>
-      <a href="https://github.com/usmanaslam402/zk-bridge-sim">Source on GitHub</a>
+      <a class="link" href="https://github.com/usmanaslam402/zk-bridge-sim" target="_blank" rel="noopener">View on GitHub <span>&rarr;</span></a>
     </article>
-
-    <article class="card">
-      <h3>ledger-explorer</h3>
-      <p>Block explorer over a generated demo chain. Searches by height, hash or address and validates hashes, parent links and nonces.</p>
+    <article class="card reveal">
+      <a class="shot" href="https://github.com/usmanaslam402/ledger-explorer" target="_blank" rel="noopener" aria-label="Ledger Explorer on GitHub">
+        <div class="slides"><img src="images/ledger-explorer-1.jpg" alt="Ledger Explorer preview 1" loading="lazy" class=on><img src="images/ledger-explorer-2.jpg" alt="Ledger Explorer preview 2" loading="lazy"><img src="images/ledger-explorer-3.jpg" alt="Ledger Explorer preview 3" loading="lazy"></div><div class="dots"><i class=on></i><i></i><i></i></div>
+      </a>
+      <h3>Ledger Explorer</h3>
+      <p>Block explorer over a generated demo chain. Search by height, hash or address; the page validates hashes, parent links and nonces on load.</p>
       <ul class="tags"><li>JavaScript</li><li>HTML</li></ul>
-      <a href="https://github.com/usmanaslam402/ledger-explorer">Source on GitHub</a>
+      <a class="link" href="https://github.com/usmanaslam402/ledger-explorer" target="_blank" rel="noopener">View on GitHub <span>&rarr;</span></a>
     </article>
-
-    <article class="card">
-      <h3>private-ai-gateway</h3>
-      <p>Gateway for self-hosted language models with API keys, per-key rate limits, load balancing and automatic failover.</p>
+    <article class="card reveal">
+      <a class="shot" href="https://github.com/usmanaslam402/private-ai-gateway" target="_blank" rel="noopener" aria-label="Private AI Gateway on GitHub">
+        <div class="slides"><img src="images/private-ai-gateway-1.jpg" alt="Private AI Gateway preview 1" loading="lazy" class=on><img src="images/private-ai-gateway-2.jpg" alt="Private AI Gateway preview 2" loading="lazy"></div><div class="dots"><i class=on></i><i></i></div>
+      </a>
+      <h3>Private AI Gateway</h3>
+      <p>Gateway for self-hosted language models: API keys, per-key rate limits, load balancing and automatic failover.</p>
       <ul class="tags"><li>Node.js</li><li>HTTP</li></ul>
-      <a href="https://github.com/usmanaslam402/private-ai-gateway">Source on GitHub</a>
+      <a class="link" href="https://github.com/usmanaslam402/private-ai-gateway" target="_blank" rel="noopener">View on GitHub <span>&rarr;</span></a>
     </article>
-
-    <article class="card">
-      <h3>subnet-router</h3>
-      <p>Routes tasks across competing workers using a moving-average score and a small exploration rate, so improving workers earn traffic back.</p>
+    <article class="card reveal">
+      <a class="shot" href="https://github.com/usmanaslam402/subnet-router" target="_blank" rel="noopener" aria-label="Subnet Router: Smart Task Routing on GitHub">
+        <div class="slides"><img src="images/subnet-router-1.jpg" alt="Subnet Router: Smart Task Routing preview 1" loading="lazy" class=on><img src="images/subnet-router-2.jpg" alt="Subnet Router: Smart Task Routing preview 2" loading="lazy"></div><div class="dots"><i class=on></i><i></i></div>
+      </a>
+      <h3>Subnet Router: Smart Task Routing</h3>
+      <p>Routes tasks across competing workers using a moving-average score and a small exploration rate, so recovering workers earn traffic back.</p>
       <ul class="tags"><li>Python</li><li>pytest</li></ul>
-      <a href="https://github.com/usmanaslam402/subnet-router">Source on GitHub</a>
+      <a class="link" href="https://github.com/usmanaslam402/subnet-router" target="_blank" rel="noopener">View on GitHub <span>&rarr;</span></a>
     </article>
-
-    <article class="card">
-      <h3>loan-flow</h3>
+    <article class="card reveal">
+      <a class="shot" href="https://github.com/usmanaslam402/loan-flow" target="_blank" rel="noopener" aria-label="LoanFlow: Lending Workflow on GitHub">
+        <div class="slides"><img src="images/loan-flow-1.jpg" alt="LoanFlow: Lending Workflow preview 1" loading="lazy" class=on><img src="images/loan-flow-2.jpg" alt="LoanFlow: Lending Workflow preview 2" loading="lazy"></div><div class="dots"><i class=on></i><i></i></div>
+      </a>
+      <h3>LoanFlow: Lending Workflow</h3>
       <p>Loan workflow core: amortization schedules, an eligibility rules engine and an audited status machine.</p>
       <ul class="tags"><li>JavaScript</li><li>Rules engine</li></ul>
-      <a href="https://github.com/usmanaslam402/loan-flow">Source on GitHub</a>
+      <a class="link" href="https://github.com/usmanaslam402/loan-flow" target="_blank" rel="noopener">View on GitHub <span>&rarr;</span></a>
     </article>
-
-    <article class="card">
-      <h3>freshcart</h3>
-      <p>Grocery marketplace storefront where one cart spans several shops, with per-shop delivery fees, minimum orders and coupons in integer cents.</p>
+    <article class="card reveal">
+      <a class="shot" href="https://github.com/usmanaslam402/freshcart" target="_blank" rel="noopener" aria-label="FreshCart: Grocery Marketplace on GitHub">
+        <div class="slides"><img src="images/freshcart-1.jpg" alt="FreshCart: Grocery Marketplace preview 1" loading="lazy" class=on><img src="images/freshcart-2.jpg" alt="FreshCart: Grocery Marketplace preview 2" loading="lazy"><img src="images/freshcart-3.jpg" alt="FreshCart: Grocery Marketplace preview 3" loading="lazy"></div><div class="dots"><i class=on></i><i></i><i></i></div>
+      </a>
+      <h3>FreshCart: Grocery Marketplace</h3>
+      <p>Storefront where one cart spans several local shops, with per-shop delivery fees, minimum orders and coupons, all in integer cents.</p>
       <ul class="tags"><li>JavaScript</li><li>HTML</li></ul>
-      <a href="https://github.com/usmanaslam402/freshcart">Source on GitHub</a>
+      <a class="link" href="https://github.com/usmanaslam402/freshcart" target="_blank" rel="noopener">View on GitHub <span>&rarr;</span></a>
     </article>
-
   </div>
 
-  <h3 class="sub">Data science and research</h3>
-  <ul class="plain">
-    <li><a href="https://github.com/usmanaslam402/Analysis-of-Emerging-Technology-trends">Analysis of emerging technology trends</a></li>
-    <li><a href="https://github.com/usmanaslam402/Innovative-Data-Exploration-with-LASSO">Data exploration with LASSO</a></li>
-    <li><a href="https://github.com/usmanaslam402/c-dashboard">c-dashboard</a></li>
-  </ul>
-  <p class="note">More repositories are on <a href="https://github.com/usmanaslam402">my GitHub profile</a>.</p>
+  <h3 class="sub reveal">Data science and research</h3>
+  <div class="research">
+    <a class="reveal" href="https://github.com/usmanaslam402/Analysis-of-Emerging-Technology-trends" target="_blank" rel="noopener"><b>Emerging technology trends</b><span>Analysis of technology trends</span></a>
+    <a class="reveal" href="https://github.com/usmanaslam402/Innovative-Data-Exploration-with-LASSO" target="_blank" rel="noopener"><b>Data exploration with LASSO</b><span>Regression and feature selection</span></a>
+    <a class="reveal" href="https://github.com/usmanaslam402/c-dashboard" target="_blank" rel="noopener"><b>c-dashboard</b><span>Dashboard project</span></a>
+  </div>
+  <p class="note reveal">More repositories are on <a href="https://github.com/usmanaslam402" target="_blank" rel="noopener">my GitHub profile</a>.</p>
 </section>
 
-<section id="skills">
-  <h2>Skills</h2>
+<section id="skills" class="wrap">
+  <h2 class="reveal">Skills</h2>
   <div class="skills">
-    <div><h3>Data</h3><ul class="tags"><li>SQL</li><li>Azure Data Factory</li><li>Databricks</li><li>Medallion architecture</li><li>Data quality</li></ul></div>
-    <div><h3>Languages</h3><ul class="tags"><li>Python</li><li>JavaScript</li><li>Node.js</li><li>Solidity</li></ul></div>
-    <div><h3>Analytics</h3><ul class="tags"><li>Power BI</li><li>LASSO and regression</li><li>Data mining</li></ul></div>
-    <div><h3>Practice</h3><ul class="tags"><li>CI/CD</li><li>Automated testing</li><li>pytest</li><li>node:test</li></ul></div>
+    <div class="reveal"><h3>Data</h3><ul class="chips"><li>SQL</li><li>Azure Data Factory</li><li>Databricks</li><li>Medallion architecture</li><li>Data quality</li></ul></div>
+    <div class="reveal"><h3>Languages</h3><ul class="chips"><li>Python</li><li>JavaScript</li><li>Node.js</li><li>Solidity</li></ul></div>
+    <div class="reveal"><h3>Analytics</h3><ul class="chips"><li>Power BI</li><li>LASSO and regression</li><li>Data mining</li></ul></div>
+    <div class="reveal"><h3>Practice</h3><ul class="chips"><li>CI/CD</li><li>Automated testing</li><li>pytest</li><li>node:test</li></ul></div>
   </div>
 </section>
 
-<section id="experience">
-  <h2>Experience</h2>
+<section id="experience" class="wrap">
+  <h2 class="reveal">Experience</h2>
   <ol class="timeline">
-    <li>
-      <h3>Business Data Analyst</h3>
-      <p class="where">Systems Edge &middot; Jan 2025 to present</p>
-      <p>Works on Azure Data Factory and Databricks pipelines with a medallion architecture, data-quality rules, CI/CD and Power BI reporting.</p>
-    </li>
-    <li>
-      <h3>Data Engineer</h3>
-      <p class="where">MIND Lab, University of West Florida &middot; Sep 2023 to Dec 2024</p>
-      <p>Built SQL, Excel and Python pipelines for research data.</p>
-    </li>
-    <li>
-      <h3>Assistant Project Manager</h3>
-      <p class="where">ABN Overseas Education, Lahore &middot; Sep 2019 to Oct 2022</p>
-      <p>Built Power BI dashboards and ERP data pipelines.</p>
-    </li>
+    <li class="reveal"><h3>Business Data Analyst</h3><p class="where">Systems Edge &middot; Jan 2025 to present</p><p>Works on Azure Data Factory and Databricks pipelines with a medallion architecture, data-quality rules, CI/CD and Power BI reporting.</p></li>
+    <li class="reveal"><h3>Data Engineer</h3><p class="where">MIND Lab, University of West Florida &middot; Sep 2023 to Dec 2024</p><p>Built SQL, Excel and Python pipelines for research data.</p></li>
+    <li class="reveal"><h3>Assistant Project Manager</h3><p class="where">ABN Overseas Education, Lahore &middot; Sep 2019 to Oct 2022</p><p>Built Power BI dashboards and ERP data pipelines.</p></li>
   </ol>
-  <h3 class="sub">Education</h3>
-  <ul class="plain">
-    <li>M.S. Data Science, University of West Florida, 2023 to 2024</li>
-    <li>B.S. Computer Software Engineering, National Textile University, 2015 to 2019</li>
-  </ul>
+  <h3 class="sub reveal">Education</h3>
+  <div class="edu">
+    <div class="reveal"><b>M.S. Data Science</b><span>University of West Florida &middot; 2023 to 2024</span></div>
+    <div class="reveal"><b>B.S. Computer Software Engineering</b><span>National Textile University &middot; 2015 to 2019</span></div>
+  </div>
 </section>
 
-<section id="contact">
-  <h2>Contact</h2>
-  <p>I'm open to Data Analyst, BI and Analytics Engineer, and Data Engineer roles. The quickest way to reach me is email.</p>
-  <p class="cta">
+<section id="contact" class="wrap contact">
+  <h2 class="reveal">Contact</h2>
+  <p class="reveal">I'm open to Data Analyst, BI and Analytics Engineer, and Data Engineer roles. The quickest way to reach me is email.</p>
+  <p class="cta reveal">
     <a class="btn primary" href="mailto:usmanaslam402@gmail.com">usmanaslam402@gmail.com</a>
-    <a class="btn" href="https://www.linkedin.com/in/usman-aslam402">LinkedIn</a>
-    <a class="btn" href="https://github.com/usmanaslam402">GitHub</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/usman-aslam402" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/usmanaslam402" target="_blank" rel="noopener">GitHub</a>
   </p>
 </section>
 
 </main>
 
-<footer>
-  <p>&copy; <span id="year">2026</span> Usman Aslam</p>
-</footer>
-
+<footer><p>&copy; <span id="year">2026</span> Usman Aslam</p></footer>
+<button class="top" id="toTop" aria-label="Back to top">&uarr;</button>
 <script src="script.js"></script>
 </body>
 </html>
