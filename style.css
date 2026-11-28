@@ -163,3 +163,6 @@ footer{text-align:center;padding:28px;border-top:1px solid var(--line);color:var
 @media(max-width:640px){.research,.skills{grid-template-columns:1fr}}
 
 .research+.note{margin-top:44px}
+
+.sg.wide{grid-column:1/-1}
+@media(max-width:640px){.sg.wide{grid-column:auto}}
