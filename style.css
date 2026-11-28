@@ -176,4 +176,8 @@ footer{text-align:center;padding:28px;border-top:1px solid var(--line);color:var
 .logos li:hover .lgo{transform:translateY(-8px) scale(1.1);box-shadow:0 0 0 3px var(--accent),0 16px 34px var(--glow)}
 .logos em{font-style:normal;font-size:.8rem;color:var(--muted);text-align:center;transition:color .3s}
 .logos li:hover em{color:var(--text)}
-.skills{display:none}
+.skills{display:grid}
+
+.sg .logos{grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:22px 10px;max-width:none}
+.sg h3{text-align:left}
+.lgo img{max-width:40px}
